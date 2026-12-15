@@ -36,7 +36,7 @@ My competitive-programming background (Codeforces Expert) gives me a strong algo
 
 <p align="center">
   <img src="assets/codeforces-expert.png" width="860" alt="Codeforces Expert profile with a contest rating of 1714">
-  <br><sub><b>Codeforces rating progression</b> (Expert, 1714)</sub>
+  <br><sub><b>Codeforces rating progression</b> (Expert, 1893)</sub>
 </p>
 
 ---
