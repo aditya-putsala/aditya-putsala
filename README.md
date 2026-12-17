@@ -27,7 +27,7 @@ My competitive-programming background (Codeforces Expert) gives me a strong algo
 
 | | Achievement |
 |:-:|-------------|
-| 🏅 | **Codeforces Expert** with a contest rating of **1714** |
+| 🏅 | **Codeforces Expert** with a contest rating of **1893** |
 | 🎯 | **Qualified the UPSC Prelims**, placing in the **top 2.5% of 200,000+ candidates** |
 | 🎓 | **B.Tech in Electronics and Communication Engineering, IIT Bhubaneswar**, with minors in Statistics and Computer Science |
 | 📜 | **4 certifications from the Scaler Data Science and Machine Learning program**: Advanced Supervised Algorithms, Unsupervised Learning and RecSys, Deep Learning and Neural Networks, and MLOps |
@@ -35,7 +35,7 @@ My competitive-programming background (Codeforces Expert) gives me a strong algo
 | 🤝 | Led NSS (National Service Scheme) drives that cleared **950 kg of waste** from two villages and organised health camps collecting **500+ litres of donated blood** |
 
 <p align="center">
-  <img src="assets/codeforces-expert.png" width="860" alt="Codeforces Expert profile with a contest rating of 1714">
+  <img src="assets/codeforces-expert.png" width="860" alt="Codeforces Expert profile with a contest rating of 1893">
   <br><sub><b>Codeforces rating progression</b> (Expert, 1893)</sub>
 </p>
 
