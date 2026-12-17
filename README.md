@@ -7,7 +7,7 @@
 **IIT Bhubaneswar** graduate · **Codeforces Expert** · Python, SQL and Machine Learning
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-putsala/)
-[![Codeforces](https://img.shields.io/badge/Codeforces-Expert%20%7C%201714-1F8ACB?logo=codeforces&logoColor=white)](https://codeforces.com/profile/Leaky_Bucket)
+[![Codeforces](https://img.shields.io/badge/Codeforces-Expert%20%7C%201893-1F8ACB?logo=codeforces&logoColor=white)](https://codeforces.com/profile/Leaky_Bucket)
 ![Open to work](https://img.shields.io/badge/Open%20to-Data%20Scientist%20%2F%20ML%20Engineer%20roles-2EA44F)
 
 </div>
